@@ -16,18 +16,27 @@ A secure command-line application for managing your passwords, 2FA secrets, and 
 
 ## Installation
 
+### Configuration
+
+create `encryption.iv` and `encryption.key` files in the root directory.
+
+```bash
+echo "16 byte secret here" > encryption.iv
+echo "32 byte secret here" > encryption.key
+```
+
 ### Quick Build
+
 ```bash
 go build -o secrets-manager.exe
 ```
 
 ### Build with Icon (Windows)
 ```bash
-build-console.bat
+build.bat
 ```
 
 This will embed a custom icon if `icon.ico` exists in the project directory.
-See `ICON_INSTRUCTIONS.md` for details on adding a custom icon.
 
 ## First Run
 

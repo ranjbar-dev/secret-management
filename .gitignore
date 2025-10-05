@@ -1,2 +1,6 @@
 secrets-manager.exe
 secrets.db
+releases/
+rsrc.syso
+encryption.iv
+encryption.key
